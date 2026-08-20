@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.ipynb_checkpoints/
+
+# Model files & data
+*.tflite
+*.pb
+checkpoint
+*.jpg
+*.png
+
+# OS
+.DS_Store

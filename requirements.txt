@@ -1,0 +1,5 @@
+tensorflow
+pyyaml==5.3
+opencv-python
+numpy
+matplotlib
